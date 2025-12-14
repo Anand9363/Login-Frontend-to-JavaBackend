@@ -1,0 +1,88 @@
+/* Center the login container */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Login Card */
+.container {
+  width: 350px;
+  padding: 35px;
+  background: #1a1a1a;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+/* Heading */
+h2 {
+  color: cyan;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #111;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+/* Input focus effect */
+input:focus {
+  border-color: cyan;
+  box-shadow: 0 0 10px cyan;
+}
+
+/* Login button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: cyan;
+  color: black;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+  background: #00f0ff;
+  box-shadow: 0 0 15px cyan;
+  transform: translateY(-2px);
+}
+
+/* Register link text */
+p {
+  color: white;
+  margin-top: 15px;
+}
+
+/* Register link */
+a {
+  color: cyan;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-shadow: 0 0 10px cyan;
+}

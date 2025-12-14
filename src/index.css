@@ -1,0 +1,157 @@
+===== RESET =====
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== LOGIN PAGE BACKGROUND ===== */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f0f0f, #001f3f, #003c8f);
+  background-size: 200% 200%;
+  animation: bgMove 8s infinite alternate ease-in-out;
+}
+
+@keyframes bgMove {
+  0% { background-position: left top; }
+  100% { background-position: right bottom; }
+}
+
+/* ===== LOGIN CARD ===== */
+.container {
+  width: 360px;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.5),
+    0 0 10px rgba(0, 255, 255, 0.4) inset;
+
+  text-align: center;
+  animation: fadeIn 0.9s ease-in-out;
+
+  transform: translateZ(30px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ===== HEADING ===== */
+h2 {
+  color: cyan;
+  margin-bottom: 18px;
+  font-size: 28px;
+  text-shadow: 0 0 10px cyan;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #bbbbbb;
+}
+
+input:focus {
+  border: 1px solid cyan;
+  box-shadow: 0 0 12px cyan;
+  outline: none;
+  transform: translateY(-3px);
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  background: cyan;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 255, 255, 0.5);
+}
+
+button:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: #00fff2;
+  box-shadow: 0 8px 25px rgba(0, 255, 255, 0.7);
+}
+
+/* ===== PARAGRAPH & LINK ===== */
+p {
+  margin-top: 12px;
+  color: white;
+}
+
+a {
+  color: cyan;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-shadow: 0 0 10px cyan;
+}
+
+/* ===== FLOATING EFFECT BACKGROUND ===== */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+  background: cyan;
+  filter: blur(80px);
+
+  animation: floatGlow 6s infinite alternate ease-in-out;
+}
+
+body::before {
+  top: 10%;
+  left: 10%;
+}
+
+body::after {
+  bottom: 10%;
+  right: 10%;
+}
+
+@keyframes floatGlow {
+  0% { transform: translateY(0px); opacity: 0.6; }
+  100% { transform: translateY(-40px); opacity: 1; }
+}
